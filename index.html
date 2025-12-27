@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<body>
+
+  <div class="app">
+  <h2>To Do List App</h2>
+
+  <textarea id="taskInput" placeholder="Tulis tugas di sini"></textarea>
+  <br><br>
+  <button onclick="addTask()">Submit</button>
+
+  <h3>To Do</h3>
+<ul id="taskList"></ul>
+
+<h3>Done</h3>
+<ul id="doneList"></ul>
+<button onclick="deleteAll()" class="delete-all">Delete All</button>
+</div>
+
+</body>
+</html>

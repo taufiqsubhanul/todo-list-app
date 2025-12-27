@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #0b1c3d;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  background-color: #102a54;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* JUDUL */
+h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: white;
+  margin-top: 20px;
+}
+
+/* INPUT */
+textarea {
+  width: 100%;
+  height: 80px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  resize: none;
+}
+
+/* BUTTON UMUM */
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* SUBMIT */
+button:not(.delete-all) {
+  background-color: #9cff00;
+  font-weight: bold;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: #16386b;
+  color: white;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* CORET DONE */
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* DELETE BUTTON */
+li button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-left: auto;
+}
+
+/* DELETE ALL */
+.delete-all {
+  background-color: red;
+  color: white;
+  margin-top: 20px;
+}
